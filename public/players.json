@@ -1,0 +1,167 @@
+[
+  {
+    "id": 1,
+    "playerName": "Virat Kohli",
+    "playerCountry": "India",
+    "playerType": "Batsman",
+    "playerImage": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHkz-CtfvMGgRgdHNQsxEMfsV37rycmXyYn4jbyBlVnEZZ-edxrgDlTl1Rbfo6teEkc2zsRuzlDUSc71RWUp5JtoegBcvnZPuUMwRmkDw&s=10",
+    "rating": 9.8,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm medium",
+    "price": 120000
+  },
+  {
+    "id": 2,
+    "playerName": "Babar Azam",
+    "playerCountry": "Pakistan",
+    "playerType": "Batsman",
+    "playerImage": "https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcSntpj_BOGpBpZnzUxRp8kCQLSsquDOJE2m-n_V8rT6YtU8jnrwgoxdDpLjY4IvHspAjzZRqMT-L36JXxZQuYtpEHH8F50aQMYN2xk56Kash_gRUUXZBR7FYHSWLuHbUMR8YBpDyW0B&s=19",
+    "rating": 9.5,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm offbreak",
+    "price": 110000
+  },
+  {
+    "id": 3,
+    "playerName": "Steve Smith",
+    "playerCountry": "Australia",
+    "playerType": "Batsman",
+    "playerImage": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTnD3ZlyKdrBPUT4GowP-Pk8xN8dt-5jmJnIRxu90gK3RpuZnIfloJbxtDYg-VHXw4QYKiW9AnN2_rZpHyBgwCKatCBdvYnk7siByqnng&s=10",
+    "rating": 9.3,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm legbreak",
+    "price": 105000
+  },
+  {
+    "id": 4,
+    "playerName": "Kane Williamson",
+    "playerCountry": "New Zealand",
+    "playerType": "Batsman",
+    "playerImage": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGMUuSIk64HQOhM5aVaxM6XjGboW7nMzCxqWyLL7InEpxB_PVK_5-wgmbTArwMYMtAmbO5oayLnO7_EktD209pVPnbAvM3cP3zolSIsmY&s=10",
+    "rating": 9.2,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm offbreak",
+    "price": 100000
+  },
+  {
+    "id": 5,
+    "playerName": "Joe Root",
+    "playerCountry": "England",
+    "playerType": "Batsman",
+    "playerImage": "https://encrypted-tbn3.gstatic.com/licensed-image?q=tbn:ANd9GcSdxRnZ7lWYM4IpULFh6f764djjSA_Q9922OMBzMUJzWhXYsxy4CmiYCp-D22Nu50_1IDP-tYIrsX2GJok",
+    "rating": 9.1,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm offbreak",
+    "price": 98000
+  },
+  {
+    "id": 6,
+    "playerName": "Rohit Sharma",
+    "playerCountry": "India",
+    "playerType": "Batsman",
+    "playerImage": "https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcSnfflFvpWZ1rzLNS5oCByMznjOqVcqNmUEPRryEpTQgP7GoMBAEiignOfQVVCyAxzLwmBZBt5x5ETZ7PyF3rndd29D5-9K1ZgneGHO_dsLneoz0753oUooNvYi5DhEOfszlk9v_vj7&s=19",
+    "rating": 9.4,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm offbreak",
+    "price": 115000
+  },
+  {
+    "id": 7,
+    "playerName": "AB de Villiers",
+    "playerCountry": "South Africa",
+    "playerType": "Batsman",
+    "playerImage": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSB6aGj1e-vJDcaU1ZFtKsqyRrlKL81G0YLf-upz34ptKG8fPSYA1aS2_XKQEgtgosqVK6iHOvq0X-au_vZLz8coyMcJbfzfw-rMObHTg&s=10https://i.pravatar.cc/300?img=7",
+    "rating": 9.7,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Wicketkeeper",
+    "price": 130000
+  },
+  {
+    "id": 8,
+    "playerName": "MS Dhoni",
+    "playerCountry": "India",
+    "playerType": "Wicketkeeper",
+    "playerImage": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMisYxySoLZqdMzfa_gqGaEXWAuo7QqjlEC0FCePqdtIPFphJg8mujQDAoLou7CSVSCjtZeUEoL2-CV4s9icH3g4GY_el8H4HAISD0IKU&s=10",
+    "rating": 9.6,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm medium",
+    "price": 125000
+  },
+  {
+    "id": 9,
+    "playerName": "Ben Stokes",
+    "playerCountry": "England",
+    "playerType": "All-rounder",
+    "playerImage": "https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcRB599JZEfgt2fiOBAG_5ozwMf-HgnTFt1b-AhO5WmViXWCgLBwsqmEExj4nRxPdNy2Sjm_ds3g-PcInwKSkGOHZbc5-vTnhoINQYp4Bs8tZD6K0bwuelCYpSeIzhqLqmrzQvhoCZBP0A&s=19",
+    "rating": 9.5,
+    "battingStyle": "Left-hand bat",
+    "bowlingStyle": "Right-arm fast-medium",
+    "price": 115000
+  },
+  {
+    "id": 10,
+    "playerName": "Shakib Al Hasan",
+    "playerCountry": "Bangladesh",
+    "playerType": "All-rounder",
+    "playerImage": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGEJRKrf6vQgme7-z9qNXD-wlwT-uOpHawbUn0C1gnN-BYGL5xm1A9Fvrr85_IcqkW_nTFVWrLyGFfIdCxJ5WJOQQ4pCALhvokViWCWQ&s=10",
+    "rating": 9.5,
+    "battingStyle": "Left-hand bat",
+    "bowlingStyle": "Slow left-arm orthodox",
+    "price": 90000
+  },
+  {
+    "id": 11,
+    "playerName": "Mustafizur Rahman",
+    "playerCountry": "Bangladesh",
+    "playerType": "Bowler",
+    "playerImage": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1NRUGaA9cRc6q2cpRBRToDG59lazOFtD0SzGicwHHtMUqp1J_QwzXm21nGbkIr5cKqxLu5nyriMnwUnNhx32E5TMNNVeu7UdPsW7Osv8&s=10",
+    "rating": 9.2,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Left-arm fast-medium",
+    "price": 110000
+  },
+  {
+    "id": 12,
+    "playerName": "Jasprit Bumrah",
+    "playerCountry": "India",
+    "playerType": "Bowler",
+    "playerImage": "https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcSDJ-DfPFl93oPNQqu7Vptm1dSB_bd3UvgFUR2u3_2zRazaCS5OwZ2CF97xrLOe1MQwt0iOoqWzgA0MpZnYtB-i74Q07BujsA7mVqV5edKPgAq_TM-rQxcACSNhu7SMzHJegpa6NZ_mEw&s=19",
+    "rating": 9.7,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm fast",
+    "price": 120000
+  },
+  {
+    "id": 13,
+    "playerName": "Shaheen Afridi",
+    "playerCountry": "Pakistan",
+    "playerType": "Bowler",
+    "playerImage": "https://encrypted-tbn3.gstatic.com/licensed-image?q=tbn:ANd9GcR2WkSajALvMYiYrcopSo06PI1oPz3GpucoQYLQck8UMb7QceKBmVBriD8sHE3MKDMlIxOvSC-vn18S1aM",
+    "rating": 9.4,
+    "battingStyle": "Left-hand bat",
+    "bowlingStyle": "Left-arm fast",
+    "price": 100000
+  },
+  {
+    "id": 14,
+    "playerName": "Trent Boult",
+    "playerCountry": "New Zealand",
+    "playerType": "Bowler",
+    "playerImage": "https://encrypted-tbn3.gstatic.com/licensed-image?q=tbn:ANd9GcQMQ9npL3DoExILmmkjfyuVn4T1X676CzppF7Iy51Waa3Zqo7YZVfEhT2Chml7oE-EcrI45BjmywPu45J0",
+    "rating": 9.3,
+    "battingStyle": "Left-hand bat",
+    "bowlingStyle": "Left-arm fast-medium",
+    "price": 95000
+  },
+  {
+    "id": 15,
+    "playerName": "Mitchell Starc",
+    "playerCountry": "Australia",
+    "playerType": "Bowler",
+    "playerImage": "https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:ANd9GcS5B0pRd8A_9uRJyHCJnXKEgjz5JAAniw-yxk_HruKsK1hfAc82UKcTVoSV3AQ8rYaaVY1RmfHl-Ztwn5U",
+    "rating": 9.5,
+    "battingStyle": "Left-hand bat",
+    "bowlingStyle": "Left-arm fast",
+    "price": 105000
+  }
+]
